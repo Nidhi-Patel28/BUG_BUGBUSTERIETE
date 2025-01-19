@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'MarvelFont';  /* Custom font name */
+    src: url('BugBusterIete\src\assets\MarvelFont.ttf') format('truetype');
+    
+  }
+
+  @font-face {
+    font-family: 'marvel2';
+    src: url('src\assets\fonts\marvel2.otf');
+  }

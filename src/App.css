@@ -1,0 +1,19 @@
+@font-face {
+  font-family: 'MarvelFont'; 
+  src: url('BugBusterIete\src\assets\MarvelFont.ttf') format('truetype');
+  
+}
+
+/* @import url('./assets/fonts/stylesheet.css'); */
+
+/* Example of applying the font to an element */
+.marvel-title {
+  font-family: 'MarvelFont';
+  font-size: 3rem;
+  color: #000000;  
+}
+
+body{
+  background-color: #000000;
+  font-family: 'MarvelFont', sans-serif;
+}

@@ -1,0 +1,81 @@
+import React, { useEffect, useState } from 'react';
+import styled from 'styled-components';
+
+const Avenger = () => {
+  const [currentClass, setCurrentClass] = useState('shield');
+  const classes = ['shield', 'hammer', 'fist', 'helmet'];
+  const duration = 1000;
+
+  useEffect(() => {
+    const loop = () => {
+      setCurrentClass((prevClass) => {
+        const nextIndex = (classes.indexOf(prevClass) + 1) % classes.length;
+        return classes[nextIndex];
+      });
+    };
+
+    const interval = setInterval(loop, duration);
+    return () => clearInterval(interval); // Clean up the interval on unmount
+  }, []);
+
+  return (
+    <AvengerWrapper className={`avenger avenger--${currentClass}`}>
+      <AvengerIcon className="avenger__icon" />
+    </AvengerWrapper>
+  );
+};
+
+const AvengerWrapper = styled.div`
+  height: 80px;
+  width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: red;
+  border-radius: 100%;
+  transition: background 0.5s;
+
+  &.avenger--fist {
+    background: #875094;
+
+    .avenger__icon {
+      background: #a2cd48;
+      clip-path: polygon(85% 90%, 75% 55%, 89% 42%, 89% 24%, 82% 22%, 80% 9%, 70% 7%, 68% 10%, 66% 6%, 56% 5%, 53% 8%, 51% 4%, 38% 5%, 36% 9%, 34% 7%, 25% 8%, 23% 12%, 17% 17%, 16% 41%, 26% 54%, 20% 90%);
+    }
+  }
+
+  &.avenger--hammer {
+    background: rgb(160, 15, 32);
+
+    .avenger__icon {
+      background: rgb(220, 234, 234);
+      clip-path: polygon(45% 95%, 55% 95%, 55% 40%, 60% 40%, 62.5% 42.5%, 85% 42.5%, 85% 7.5%, 62.5% 7.5%, 60% 5%, 40% 5%, 37.5% 7.5%, 15% 7.5%, 15% 42.5%, 37.5% 42.5%, 40% 40%, 45% 40%, 45% 95%);
+    }
+  }
+
+  &.avenger--shield {
+    background: rgb(30, 82, 133);
+
+    .avenger__icon {
+      background: white;
+      clip-path: polygon(79% 96%, 79% 96%, 68% 62%, 68% 62%, 98% 40%, 98% 40%, 61% 40%, 61% 40%, 50% 5%, 50% 5%, 39% 40%, 39% 40%, 2% 40%, 2% 40%, 32% 62%, 32% 62%, 21% 96%, 21% 96%, 50% 75%, 50% 75%, 50% 75%);
+    }
+  }
+
+  &.avenger--helmet {
+    background: #aa0505;
+
+    .avenger__icon {
+      background: #fbca03;
+      clip-path: polygon(60% 95%, 70% 75%, 72.5% 65%, 80% 60%, 80% 35%, 75% 32.5%, 74% 25%, 70% 15%, 65% 10%, 50% 5%, 35% 10%, 30% 15%, 26% 25%, 25% 32.5%, 20% 35%, 20% 60%, 27.5% 65%, 30% 75%, 40% 95%, 40% 95%, 40% 95%);
+    }
+  }
+`;
+
+const AvengerIcon = styled.div`
+  height: 50px;
+  width: 50px;
+  transition: clip-path 0.5s;
+`;
+
+export default Avenger;
