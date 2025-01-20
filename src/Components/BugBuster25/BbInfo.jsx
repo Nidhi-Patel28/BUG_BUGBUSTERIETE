@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import './BBInfo.css';
 import CaptionButton from '../CaptianButton';
 import IronmanButton from '../IronmanButton';
-import SpidermanAnimation from '../SpiderManAnimation';
+
+import SpidermanAnimation from '../SpidermanAnimation';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
