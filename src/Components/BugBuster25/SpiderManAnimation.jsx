@@ -37,7 +37,7 @@ const Spiderman = styled.img`
   width: 300px;
   vertical-align: top;
   margin-top: -50px;
-  animation: ${SpiderManAnimation} 3s infinite alternate;
+  animation: ${spidermanAnimation} 3s infinite alternate;
 `;
 
 const Shadow = styled.div`

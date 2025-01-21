@@ -2,8 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './BBInfo.css';
 import CaptionButton from '../CaptianButton';
 import IronmanButton from '../IronmanButton';
-
-import SpiderManAnimation from 'BugBuster2\src\Components\SpiderManAnimation.jsx';
+import SpiderManAnimation from './SpiderManAnimation';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
