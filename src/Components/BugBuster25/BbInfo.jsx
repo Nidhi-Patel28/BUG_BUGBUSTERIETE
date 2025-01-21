@@ -73,7 +73,7 @@ const BbInfo = () => {
           </div>
 
           {/* Buttons */}
-          <div className="flex flex-wrap justify-center lg:justify-start gap-6 mt-8" data-aos="fade-right">
+          <div className="flex flex-wrap justify-center lg:justify-start gap-28 pl-16 mt-18" data-aos="fade-right">
             <CaptionButton
               onClick={() =>
                 window.open(

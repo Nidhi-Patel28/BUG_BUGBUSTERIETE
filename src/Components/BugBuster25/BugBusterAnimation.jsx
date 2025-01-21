@@ -10,7 +10,7 @@ const BugBusterAnimation = () => {
       
       <div className="pane">
         <div className="rotate">
-          <div className="logo">BUGBUSTER  24-25</div>
+          <div className="logo">BUGBUSTER   <span className="logomid">2.0</span>  </div>
           
         </div>
       </div>

@@ -220,7 +220,18 @@ font-face {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%) rotate3d(1, -1, 0, 40deg) scale(2);
+  text-align: center; /* Center the text */
 }
+
+.bugbuster-animation .logomid {
+  display: block; /* Ensures 2.0 is on the next line */
+  font-size: 1; /* Adjust size for 2.0 */
+  color: white; /* Highlight 2.0 */
+  font-weight: bold;
+  text-align: center; /* Center 2.0 */
+  margin-top: -0.2em; /* Fine-tune vertical spacing */
+}
+
 
 /* Keyframes for rotating text */
 @keyframes rotateText {
