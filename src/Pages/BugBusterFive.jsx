@@ -1,5 +1,5 @@
 import React from 'react'
-import BugbusterAnimation from '../Components/BugBuster25/BugBusterAnimation'
+import BugBusterAnimation from '../Components/BugBuster25/BugBusterAnimation'
 import TimelineBB from '../Components/BugBuster25/TimelineBB'
 import BbInfo from '../Components/BugBuster25/BbInfo'
 import BugBusterFaq from '../Components/BugBuster25/BugBusterFaq'
@@ -10,7 +10,7 @@ import PrizeDisplay from '../Components/PrizeDisplay'
 const BugBusterFive = () => {
   return (
    <>
-    <BugbusterAnimation/>
+    <BugBusterAnimation/>
     <BbInfo/>
     <TimelineBB/>
     <PrizeDisplay/>

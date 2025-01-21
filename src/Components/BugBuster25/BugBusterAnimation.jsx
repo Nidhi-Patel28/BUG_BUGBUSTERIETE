@@ -1,9 +1,9 @@
 // BugbusterAnimation.js
 import React from "react";
-import "./BugbusterAnimation.scss"; // Import SCSS for styles
+import "./BugBusterAnimation.scss"; // Import SCSS for styles
 
 
-const BugbusterAnimation = () => {
+const BugBusterAnimation = () => {
   return (
     <div className="bugbuster-animation">
       <div className="bg"></div>
@@ -18,4 +18,4 @@ const BugbusterAnimation = () => {
   );
 };
 
-export default BugbusterAnimation;
+export default BugBusterAnimation;
