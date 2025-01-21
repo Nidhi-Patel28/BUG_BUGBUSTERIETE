@@ -1,8 +1,10 @@
+
+
 import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
-// Trophy images - these should be imported or passed as URLs
+// Trophy images
 import firstPlaceTrophy from '../assets/first.png';
 import secondPlaceTrophy from '../assets/second.png';
 import thirdPlaceTrophy from '../assets/third.png';
@@ -10,19 +12,22 @@ import thirdPlaceTrophy from '../assets/third.png';
 const PrizeDisplay = ({ prizes }) => {
   useEffect(() => {
     AOS.init({
-      duration: 1500, // Duration of animation
-      once: false, // Ensures animation happens every time the element is in view
+      duration: 1500,
+      once: false,
     });
-    AOS.refresh(); // Refresh to make sure AOS is re-triggered
+    AOS.refresh();
   }, []);
 
   return (
-    <div className="p-4 md:p-8 bg-black min-h-screen mt-20">
+    <div
+      className="p-4 md:p-8 bg-black min-h-screen mt-40 prize-display" // Increased `mt-20` to `mt-40` for more space
+      style={{ zIndex: 10, position: 'relative' }}
+    >
       <h1 className="text-4xl md:text-6xl sm:text-3xl lg:text-7xl font-MarvelFont font-bold text-white text-center mb-12">
         Prize Distribution
       </h1>
       <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 lg:gap-16">
-        {/* Second Place - Left Trophy Animation */}
+        {/* Second Place */}
         <div className="flex flex-col justify-center items-center w-full sm:w-1/2 md:w-auto">
           <img
             src={secondPlaceTrophy}
@@ -38,7 +43,7 @@ const PrizeDisplay = ({ prizes }) => {
           </div>
         </div>
 
-        {/* First Place - Center Trophy Animation */}
+        {/* First Place */}
         <div className="flex flex-col justify-center items-center w-full sm:w-1/2 md:w-auto">
           <img
             src={firstPlaceTrophy}
@@ -54,7 +59,7 @@ const PrizeDisplay = ({ prizes }) => {
           </div>
         </div>
 
-        {/* Third Place - Right Trophy Animation */}
+        {/* Third Place */}
         <div className="flex flex-col justify-center items-center w-full sm:w-1/2 md:w-auto">
           <img
             src={thirdPlaceTrophy}
