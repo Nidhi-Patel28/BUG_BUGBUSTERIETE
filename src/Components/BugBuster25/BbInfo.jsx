@@ -3,7 +3,7 @@ import './BBInfo.css';
 import CaptionButton from '../CaptianButton';
 import IronmanButton from '../IronmanButton';
 
-import SpiderManAnimation from '../SpiderManAnimation';
+import SpiderManAnimation from 'BugBuster2\src\Components\SpiderManAnimation.jsx';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
