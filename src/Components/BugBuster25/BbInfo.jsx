@@ -3,7 +3,7 @@ import './BBInfo.css';
 import CaptionButton from '../CaptianButton';
 import IronmanButton from '../IronmanButton';
 
-import SpidermanAnimation from '../SpidermanAnimation';
+import SpiderManAnimation from '../SpiderManAnimation';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
@@ -99,7 +99,7 @@ const BbInfo = () => {
 
         {/* Spiderman Animation */}
         <div className="mt-12 lg:mt-0 lg:w-2/5 flex justify-center" data-aos="fade-left">
-          <SpidermanAnimation />
+          <SpiderManAnimation />
         </div>
       </div>
     </div>

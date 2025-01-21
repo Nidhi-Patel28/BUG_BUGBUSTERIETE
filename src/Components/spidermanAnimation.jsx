@@ -37,7 +37,7 @@ const Spiderman = styled.img`
   width: 300px;
   vertical-align: top;
   margin-top: -50px;
-  animation: ${spidermanAnimation} 3s infinite alternate;
+  animation: ${SpiderManAnimation} 3s infinite alternate;
 `;
 
 const Shadow = styled.div`
@@ -49,7 +49,7 @@ const Shadow = styled.div`
   animation: ${shadowAnimation} 2s infinite alternate;
 `;
 
-const SpidermanAnimation = () => {
+const SpiderManAnimation = () => {
   return (
     <Container>
       <Spiderman src="https://i.ibb.co/XDFkXMx/spiderman-colgado.png" alt="Spiderman hanging" />
@@ -58,4 +58,4 @@ const SpidermanAnimation = () => {
   );
 };
 
-export default SpidermanAnimation;
+export default SpiderManAnimation;
