@@ -27,10 +27,10 @@ const Footer = () => {
           <h3 className="text-2xl font-bold mb-2">Contact</h3>
           <p className="text-xl font-semibold mb-1">Email: <a href="mailto:iete.spit.ac.in" className="text-yellow-400">iete.spit.ac.in</a></p>
           <p className="text-md ">
-            <span className="font-semibold">Asmiya Sayyad</span>:  +91 9820314021
+            <span className="font-semibold">Asmiya Sayyad</span>:  +91 9860232167
           </p>
           <p className="text-md ">
-            <span className="font-semibold">Woodrow Gonsalves</span>: +91 9330997463
+            <span className="font-semibold">Woodrow Gonsalves</span>: +91 7700067188
           </p>
         </div>
 
